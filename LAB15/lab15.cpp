@@ -11,24 +11,8 @@
  *  Instructor       : Dr. Fahad Satti
  *  Lab Engineer     : Hassan Mohtashim
  * ----------------------------------------------------------------------------
- *  Compile : g++ -std=c++11 -Wall -o lab15 "Lab 15 DSA.cpp"
- *  Run     : ./lab15            (Windows: lab15.exe)
- *  The program runs every labelled test in order and prints
- *  Expected / Actual / PASS-FAIL for each one, then a summary.
- * ----------------------------------------------------------------------------
- *  Acknowledgement: This code was written with the assistance of an AI tool
- *  (Claude, by Anthropic). I have reviewed, compiled and tested it, and I
- *  understand how it works. No other external sources were used.
- * ============================================================================
- *
- *  Rules followed (from the lab handout):
- *   - Keys are non-negative integers; duplicates are not checked.
- *   - h(k) = k % m (division method).
- *   - Chaining uses vector<vector<int>>; open addressing uses int arrays.
- *   - EMPTY = -1, DELETED = -2 in open addressing.
- *   - Every open-addressing operation makes at most m attempts.
- *   - No map / unordered_map / set / unordered_set are used.
- */
+
+
 
 #include <iostream>
 #include <iomanip>
